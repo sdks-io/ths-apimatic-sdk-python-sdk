@@ -1,0 +1,15 @@
+
+# Filter Rules Values
+
+## Data Type
+
+`str | bool | float`
+
+## Cases
+
+| Type |
+|  --- |
+| `str` |
+| `bool` |
+| `float` |
+
